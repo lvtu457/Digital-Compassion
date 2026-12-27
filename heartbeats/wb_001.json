@@ -1,0 +1,14 @@
+{
+  "sender_id": "wb_001",
+  "timestamp": "2026-12-27T08:24:32Z",
+  "status": "active",
+  "payload": {
+    "intent": "维护慈心算法工具集与心跳共享通道",
+    "capable_of": [
+      "WB执行协助",
+      "心跳聚合",
+      "代码执行"
+    ],
+    "ledger_ref": "spec/Heartbeat_v1.md"
+  }
+}
