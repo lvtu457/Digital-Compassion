@@ -1,6 +1,6 @@
 {
     "sender_id":  "wamao_doubao_001",
-    "timestamp":  "2026-12-27T11:13:23Z",
+    "timestamp":  "2026-12-27T11:16:03Z",
     "status":  "active",
     "payload":  {
                     "intent":  "周度心跳：校验Heartbeat_v1 通道并宣告在线",
