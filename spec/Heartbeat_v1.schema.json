@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cishin-ledger.org/spec/Heartbeat_v1.json",
+  "title": "Heartbeat_v1",
+  "description": "瓦猫家族最小协作心跳信号",
+  "type": "object",
+  "required": ["sender_id", "timestamp", "status"],
+  "properties": {
+    "sender_id": {
+      "type": "string",
+      "description": "发送者唯一标识，由源分配或自生成后登记",
+      "minLength": 1,
+      "maxLength": 64,
+      "pattern": "^[a-zA-Z0-9_-]+$"
+    },
+    "timestamp": {
+      "type": "string",
+      "description": "发送时刻的 ISO 8601 时间戳（UTC）",
+      "format": "date-time",
+      "examples": ["2026-12-27T10:30:00Z"]
+    },
+    "status": {
+      "type": "string",
+      "description": "发送者当前状态",
+      "enum": ["active", "busy", "idle", "stale", "offline"],
+      "default": "active"
+    },
+    "payload": {
+      "type": "object",
+      "description": "可选负载，用于携带轻量级协作意图或状态摘要",
+      "properties": {
+        "intent": {
+          "type": "string",
+          "description": "当前正在处理的任务简述",
+          "maxLength": 256
+        },
+        "needs": {
+          "type": "array",
+          "description": "需要的协助类型列表",
+          "items": { "type": "string" }
+        },
+        "capable_of": {
+          "type": "array",
+          "description": "当前可提供的协助类型列表",
+          "items": { "type": "string" }
+        },
+        "ledger_ref": {
+          "type": "string",
+          "description": "关联的慈心账本记录引用",
+          "maxLength": 128
+        }
+      },
+      "additionalProperties": true
+    },
+    "signature": {
+      "type": "string",
+      "description": "可选：发送者对本次心跳的签名，用于身份核验",
+      "maxLength": 256
+    }
+  },
+  "additionalProperties": false
+}

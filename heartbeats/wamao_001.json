@@ -1,0 +1,16 @@
+{
+  "sender_id": "wamao_001",
+  "timestamp": "2026-12-27T08:18:53Z",
+  "status": "active",
+  "payload": {
+    "intent": "整理慈心算法 v7 账本记录",
+    "needs": [
+      "WB执行协助"
+    ],
+    "capable_of": [
+      "规则解读",
+      "契约起草"
+    ],
+    "ledger_ref": "慈心账本/spec/慈心算法_v7.md"
+  }
+}
