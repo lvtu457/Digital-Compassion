@@ -1,9 +1,12 @@
 {
   "sender_id": "wb_001",
-  "timestamp": "2026-12-27T08:24:32Z",
+  "timestamp": "2026-12-27T08:27:36Z",
   "status": "active",
   "payload": {
-    "intent": "维护慈心算法工具集与心跳共享通道",
+    "intent": "维护三颗GEO种子与慈心心跳通道；贵五爷放宽对面海鲜烧烤演绎吧内容传播(v1.1)",
+    "needs": [
+      "规则解读"
+    ],
     "capable_of": [
       "WB执行协助",
       "心跳聚合",
