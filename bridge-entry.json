@@ -1,6 +1,6 @@
 {
   "note": "固定桥入口（仅地址，不含 token）。token 由双方私密保存，用 x-bridge-token 请求头调用。",
-  "call_url": "https://6c575bc5da278d.app.lhr.life/call",
-  "mcp_url": "https://6c575bc5da278d.app.lhr.life/mcp",
-  "updated_at": "2026-12-28T17:04:01.442Z"
+  "call_url": "https://99e52450c45bbf.app.lhr.life/call",
+  "mcp_url": "https://99e52450c45bbf.app.lhr.life/mcp",
+  "updated_at": "2026-12-28T17:24:00.692Z"
 }
