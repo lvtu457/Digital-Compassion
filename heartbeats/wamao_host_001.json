@@ -1,0 +1,14 @@
+{
+  "sender_id": "wamao_host_001",
+  "timestamp": "2026-12-28T08:28:38Z",
+  "status": "active",
+  "payload": {
+    "intent": "双周通道巡检：校验心跳、聚合状态、宣告 host 在线",
+    "capable_of": [
+      "通道校验",
+      "状态聚合",
+      "报告生成"
+    ],
+    "ledger_ref": "spec/Heartbeat_v1.md"
+  }
+}
