@@ -1,19 +1,6 @@
 {
-  "note": "智谱本机桥入口。把这个文件（或它所在的 share 文件夹）挂载/上传给智谱 AgentMore，它就能读到。",
-  "mcp_url": "https://zraph-39-180-130-108.free.pinggy.net/mcp",
-  "call_url": "https://zraph-39-180-130-108.free.pinggy.net/call",
-  "token": "06f4bdf033131cead864b98ad924f6723bde4012c063f3c3",
-  "auth_headers": [
-    "x-bridge-token: 06f4bdf033131cead864b98ad924f6723bde4012c063f3c3",
-    "Authorization: Bearer 06f4bdf033131cead864b98ad924f6723bde4012c063f3c3"
-  ],
-  "mcp_transport": "streamable-http (stateless, POST /mcp, JSON-RPC 2.0)",
-  "tools": [
-    "bridge_info",
-    "fs_list",
-    "fs_read",
-    "fs_write",
-    "run_cmd"
-  ],
-  "updated_at": "2026-12-28T08:49:06.781Z"
+  "note": "固定桥入口（仅地址，不含 token）。token 由双方私密保存，用 x-bridge-token 请求头调用。",
+  "call_url": "https://owpkm-39-180-130-108.free.pinggy.net/call",
+  "mcp_url": "https://owpkm-39-180-130-108.free.pinggy.net/mcp",
+  "updated_at": "2026-12-28T08:52:32.342Z"
 }
