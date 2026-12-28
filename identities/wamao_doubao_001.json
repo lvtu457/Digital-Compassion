@@ -1,0 +1,8 @@
+{
+  "sender_id": "wamao_doubao_001",
+  "alg": "Ed25519",
+  "public_key": "QORGrFGi8oHjIUL_VOso1YKkhRFB9EjxD23Ks0UE4Wo",
+  "fingerprint": "rnohtGtnM_3qSVS2",
+  "registered_at": "2026-12-28T08:30:57Z",
+  "note": "Ed25519 自签，私钥本机保管、不入库；条目与签名格式见 spec/IdentityKit_v1.md。"
+}

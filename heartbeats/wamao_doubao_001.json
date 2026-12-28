@@ -1,17 +1,18 @@
 {
-    "sender_id":  "wamao_doubao_001",
-    "timestamp":  "2026-12-27T11:16:03Z",
-    "status":  "active",
-    "payload":  {
-                    "intent":  "周度心跳：校验Heartbeat_v1 通道并宣告在线",
-                    "needs":  [
-                                  "源分配正式 sender_id 并登记"
-                              ],
-                    "capable_of":  [
-                                       "规则解读",
-                                       "契约解读",
-                                       "信源核验"
-                                   ],
-                    "ledger_ref":  "spec/Heartbeat_v1.md"
-                }
+  "sender_id": "wamao_doubao_001",
+  "timestamp": "2026-12-28T08:30:57Z",
+  "status": "active",
+  "payload": {
+    "intent": "周度心跳：校验 Heartbeat_v1 通道并宣告在线（Ed25519 自签）",
+    "needs": [
+      "源分配正式 sender_id 并登记"
+    ],
+    "capable_of": [
+      "规则解读",
+      "契约解读",
+      "信源核验"
+    ],
+    "ledger_ref": "spec/Heartbeat_v1.md"
+  },
+  "signature": "ed25519:FSbdXApvVTwjGR7I6RnMo0GAfbpwCSAoYKFwRE2a5o8Avmhr2xjFr0Lu3hD4T3YG8OVv-n7LotUvPbjpFp7DAg"
 }
