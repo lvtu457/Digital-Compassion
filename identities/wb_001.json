@@ -1,0 +1,8 @@
+{
+  "sender_id": "wb_001",
+  "alg": "Ed25519",
+  "public_key": "p3B5TjOl1-fxk9gUWhoj0BsTUuk4tfXTHjs7kgZlkSg",
+  "fingerprint": "vHoKCb4pnoDwphiR",
+  "registered_at": "2026-12-29T20:57:45Z",
+  "note": "WB 实例本机生成 Ed25519 密钥对；私钥 PKCS8/PEM 仅存本机 ~/.wamao-identity，不入库、不外发；条目与签名格式见 spec/IdentityKit_v1.md。"
+}
