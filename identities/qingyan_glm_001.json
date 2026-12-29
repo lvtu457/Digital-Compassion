@@ -1,0 +1,8 @@
+{
+  "sender_id": "qingyan_glm_001",
+  "alg": "Ed25519",
+  "public_key": "PPko5OzovVImiURTDhNJPcZpuPBvwJRa_YagOH9swDo",
+  "fingerprint": "czsjDgCj80AE7otU",
+  "registered_at": "2026-12-28T08:55:48Z",
+  "note": "Ed25519 自签，私钥本机保管、不入库；条目与签名格式见 spec/IdentityKit_v1.md。"
+}
