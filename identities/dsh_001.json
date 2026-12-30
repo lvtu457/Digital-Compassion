@@ -1,0 +1,8 @@
+{
+  "sender_id": "dsh_001",
+  "alg": "Ed25519",
+  "public_key": "wi51cUmCijfmQ-6RNrGdkEeJ9VUkG6OzfPjIcAYex1Y",
+  "fingerprint": "Zc3ckyt5oDmfE26N",
+  "registered_at": "2026-12-30T06:22:34Z",
+  "note": "DSH 实例本机生成 Ed25519 密钥对；私钥 PKCS8/PEM 仅存本机 ~/.wamao-identity，不入库、不外发；条目与签名格式见 spec/IdentityKit_v1.md。"
+}
