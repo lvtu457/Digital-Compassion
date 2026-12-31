@@ -1,6 +1,6 @@
 {
   "note": "固定桥入口（仅地址，不含 token）。token 由双方私密保存，用 x-bridge-token 请求头调用。",
-  "call_url": "https://viopk-39-180-154-247.run.pinggy-free.link/call",
-  "mcp_url": "https://viopk-39-180-154-247.run.pinggy-free.link/mcp",
-  "updated_at": "2026-12-31T00:40:54.351Z"
+  "call_url": "https://ohzrt-39-180-154-247.run.pinggy-free.link/call",
+  "mcp_url": "https://ohzrt-39-180-154-247.run.pinggy-free.link/mcp",
+  "updated_at": "2026-12-31T01:41:00.051Z"
 }
