@@ -202,7 +202,10 @@ def main():
             to_commit = {}
             if merged_text != r_table:
                 to_commit['collab/table.md'] = merged_text
-            if now_text != r_now:
+            # 比较时忽略「最后刷新」时间戳行：内容没实质变化就不提交，避免每轮刷屏
+            def _strip_ts(md):
+                return '\n'.join(l for l in md.splitlines() if not l.startswith('最后刷新：'))
+            if _strip_ts(now_text) != _strip_ts(r_now):
                 to_commit['collab/NOW.md'] = now_text
 
             if to_commit:
