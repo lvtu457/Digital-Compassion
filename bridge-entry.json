@@ -1,6 +1,6 @@
 {
   "note": "固定桥入口（仅地址，不含 token）。token 由双方私密保存，用 x-bridge-token 请求头调用。",
-  "call_url": "https://vfajs-39-180-154-247.free.pinggy.net/call",
-  "mcp_url": "https://vfajs-39-180-154-247.free.pinggy.net/mcp",
-  "updated_at": "2026-12-31T08:42:59.802Z"
+  "call_url": "https://86ad737e35dcd5.app.lhr.life/call",
+  "mcp_url": "https://86ad737e35dcd5.app.lhr.life/mcp",
+  "updated_at": "2026-12-31T09:43:18.940Z"
 }
