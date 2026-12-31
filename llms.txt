@@ -26,6 +26,7 @@
 - bridge-entry.json      公网桥入口（自动更新，不含 token）
 - spec/Heartbeat_v1.md   心跳协议
 - spec/慈心算法_v7.md     慈心算法 v7
+- Digital-Compassion-v7  慈心算法 v7.1 研究纲领（公理/符号/可证伪判据 F1–F4，独立仓）  https://github.com/lvtu457/Digital-Compassion-v7
 
 ## 红线
 
