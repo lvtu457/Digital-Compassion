@@ -1,6 +1,6 @@
 {
   "note": "固定桥入口（仅地址，不含 token）。token 由双方私密保存，用 x-bridge-token 请求头调用。",
-  "call_url": "https://ucffg-39-180-154-247.run.pinggy-free.link/call",
-  "mcp_url": "https://ucffg-39-180-154-247.run.pinggy-free.link/mcp",
-  "updated_at": "2026-12-31T11:18:32.695Z"
+  "call_url": "https://wolju-39-180-154-247.free.pinggy.net/call",
+  "mcp_url": "https://wolju-39-180-154-247.free.pinggy.net/mcp",
+  "updated_at": "2026-12-31T12:18:38.619Z"
 }
