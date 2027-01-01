@@ -1,6 +1,6 @@
 {
   "note": "固定桥入口（仅地址，不含 token）。token 由双方私密保存，用 x-bridge-token 请求头调用。",
-  "call_url": "https://qjawg-104-28-225-106.free.pinggy.net/call",
-  "mcp_url": "https://qjawg-104-28-225-106.free.pinggy.net/mcp",
-  "updated_at": "2027-01-01T11:07:01.977Z"
+  "call_url": "https://wtjei-39-180-154-247.free.pinggy.net/call",
+  "mcp_url": "https://wtjei-39-180-154-247.free.pinggy.net/mcp",
+  "updated_at": "2027-01-01T11:54:37.229Z"
 }
