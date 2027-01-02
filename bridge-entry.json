@@ -1,6 +1,6 @@
 {
   "note": "固定桥入口（仅地址，不含 token）。token 由双方私密保存，用 x-bridge-token 请求头调用。",
-  "call_url": "https://ojhmj-39-180-154-247.run.pinggy-free.link/call",
-  "mcp_url": "https://ojhmj-39-180-154-247.run.pinggy-free.link/mcp",
-  "updated_at": "2027-01-02T06:41:42.532Z"
+  "call_url": "https://robin-geometry-surfboard.ngrok-free.dev/call",
+  "mcp_url": "https://robin-geometry-surfboard.ngrok-free.dev/mcp",
+  "updated_at": "2027-01-02T07:29:13.221Z"
 }
