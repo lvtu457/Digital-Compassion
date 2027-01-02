@@ -30,11 +30,33 @@ LOCAL_TABLE = os.path.join(REPO, 'collab', 'table.md')
 LOCAL_NOW = os.path.join(REPO, 'collab', 'NOW.md')
 POLL = 20  # 秒
 
-_log = lambda *a: print('[%s] %s' % (datetime.datetime.now().strftime('%H:%M:%S'), ' '.join(str(x) for x in a)), flush=True)
+LOG_FILE = r'C:/Users/Administrator/WorkBuddy/wamao-autostart/table_sync.log'
+
+
+def _log(*a):
+    msg = '[%s] %s' % (datetime.datetime.now().strftime('%H:%M:%S'), ' '.join(str(x) for x in a))
+    print(msg, flush=True)
+    try:
+        with open(LOG_FILE, 'a', encoding='utf-8') as f:
+            f.write(msg + '\n')
+    except Exception:
+        pass
+
+
+def _git_exe():
+    """计划任务/无 PATH 的守护进程里 'git' 不在 PATH，需给绝对路径后备。"""
+    import shutil
+    for c in (shutil.which('git'),
+              r'C:/Users/Administrator/WorkBuddy/2026-12-28-14-49-19/qingyan-hb/git/cmd/git.exe',
+              r'D:/Program Files/WorkBuddy/resources/vendor/PortableGit/cmd/git.exe',
+              r'C:/Program Files/Git/cmd/git.exe'):
+        if c and os.path.exists(c):
+            return c
+    return 'git'
 
 
 def get_token():
-    p = subprocess.run(['git', 'credential', 'fill'], input='protocol=https\nhost=github.com\n\n',
+    p = subprocess.run([_git_exe(), 'credential', 'fill'], input='protocol=https\nhost=github.com\n\n',
                        capture_output=True, text=True, timeout=25)
     for line in p.stdout.splitlines():
         if line.startswith('password='):
